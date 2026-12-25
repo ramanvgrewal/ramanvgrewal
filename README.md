@@ -1,10 +1,10 @@
 # Raman Grewal
 
-I’m building **TrendXee**, a place to discover independent Indian fashion labels and find pieces worth building an outfit around.
+I’m building **TrendXee**, a place to discover independent Indian fashion labels and see which ones creators are talking about this week.
 
 **[Find your next fit on TrendXee ↗](https://trendxee.com/)**
 
-[![TrendXee launch artwork with the tagline Fits before they go viral](assets/trendxee.png)](https://trendxee.com/)
+[![TrendXee homepage with the headline Indian labels, before they go viral](assets/trendxee-homepage.png)](https://trendxee.com/)
 
 ### What I built
 
